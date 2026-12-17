@@ -1,0 +1,13 @@
+{
+  "scope": "development evaluation; not independent confirmation",
+  "datasets": ["CIC_IDS2017", "USTC", "ISCX"],
+  "model_seeds": [42, 123, 2026, 2027, 3407],
+  "support_draws": [0, 1],
+  "shots": 5,
+  "reference_budgets": [128, 256, 512, 1024, 2048, 4096, 5120, 8192, 16384],
+  "target_fprs": [0.001, 0.01],
+  "reference_modes": ["D0-C1", "D3-C1"],
+  "input_bytes": 512,
+  "statistical_dimensions": {"CIC_IDS2017": 77, "USTC": 25, "ISCX": 25},
+  "note": "Explanatory protocol summary, not an executable replacement for per-run configurations."
+}

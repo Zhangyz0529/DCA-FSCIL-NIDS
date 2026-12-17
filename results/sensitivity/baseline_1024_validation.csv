@@ -1,0 +1,6 @@
+metric,matched_rows,valid,max_abs_difference,failures_above_1e-10
+false_positives,1752,1752,0.0,0
+actual_fpr,1752,1752,0.0,0
+novel_macro_tpr,1752,1752,0.0,0
+novel_micro_tpr,1752,1752,0.0,0
+gated_macro_f1,1752,1752,4.440892098500626e-16,0

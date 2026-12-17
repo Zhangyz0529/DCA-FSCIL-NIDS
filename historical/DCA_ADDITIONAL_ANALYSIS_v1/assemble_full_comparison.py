@@ -1,0 +1,22 @@
+"""Append gate-bypassed diagnostics to existing actual operating records."""
+from pathlib import Path
+import pandas as pd
+P=Path(__file__).resolve().parent;ROOT=P.parent
+missing=pd.read_csv(ROOT/'PAPER_FIGURE_REVISION_v3/data/COMMON_COHORT_MISSING_RECORDS.csv');missing=missing[missing.source.eq('actual operation')];c1=pd.read_csv(P/'reference_sensitivity_rows.csv');c1=c1[(c1['size']==1024)&(c1.alarm=='D3')].copy();c1['mode_key']='D3-C1';c2=pd.read_csv(P/'missing_d3_c2_replay.csv');keys=['dataset','sequence','variant','seed','draw','stage','target_fpr','mode_key'];c2=c2[c2.mode_key.eq('D3-C2')].drop_duplicates(keys);need=missing.merge(pd.concat([c1,c2],ignore_index=True),on=keys,how='left',validate='one_to_one',indicator=True)
+assert need._merge.eq('both').all(),need[need._merge.ne('both')][keys].to_string(index=False)
+directpath=P/'missing_96_actual_direct.csv'
+if directpath.exists():
+ direct=pd.read_csv(directpath);check=need.merge(direct,on=keys,validate='one_to_one',suffixes=('_replay','_direct'));assert ((check.actual_fpr_replay-check.actual_fpr_direct).abs()<1e-12).all();assert ((check.gated_macro_f1_replay-check.gated_macro_f1_direct).abs()<1e-12).all();need=need.drop(columns=['no_alarm','attack_alarms'],errors='ignore').merge(direct[keys+['no_alarm','attack_alarms']],on=keys,validate='one_to_one')
+need['origin']='gate_bypassed_exploratory_replay'; need.to_csv(P/'missing_96_actual_replayed.csv',index=False)
+old=pd.read_csv(P/'operational_stage_rows.csv');old['gated_macro_f1']=old.end_to_end_macro_f1;old['origin']='original_gate_evaluation';cols=keys+(['no_alarm'] if 'no_alarm' in need.columns else [])+['actual_fpr','false_positives','benign_count','novel_macro_tpr','novel_micro_tpr','gated_macro_f1','origin'];d=pd.concat([old[cols],need[cols]],ignore_index=True);assert not d.duplicated(keys).any();d.to_csv(P/'full_stage_operations_augmented.csv',index=False)
+d['exceeds']=d.actual_fpr>d.target_fpr;d['exceeds2']=d.actual_fpr>2*d.target_fpr;d['exceeds10']=d.actual_fpr>10*d.target_fpr
+d.groupby(['dataset','mode_key','target_fpr','stage']).agg(n=('actual_fpr','size'),mean_fpr=('actual_fpr','mean'),violation=('exceeds','mean'),violation2=('exceeds2','mean'),violation10=('exceeds10','mean'),max_fpr=('actual_fpr','max'),replayed=('origin',lambda x:(x=='gate_bypassed_exploratory_replay').sum())).to_csv(P/'augmented_stage_summary.csv')
+audit=pd.read_csv(ROOT/'PAPER_FIGURE_REVISION_v3/data/COMMON_COHORT_SETTING_AUDIT.csv');d=d.merge(audit[['dataset','sequence','variant','included']],on=['dataset','sequence','variant'],validate='many_to_one'); last=d[d.stage.eq(d.dataset.map({'CIC_IDS2017':4,'USTC':3}))];metrics=['actual_fpr','novel_macro_tpr','novel_micro_tpr','gated_macro_f1'];seed=last.groupby(['dataset','mode_key','target_fpr','seed'])[metrics].mean().reset_index();seed.to_csv(P/'augmented_final_seed_blocks.csv',index=False); common=last[last.included].groupby(['dataset','mode_key','target_fpr','seed'])[metrics].mean().reset_index();pd.concat([seed.assign(cohort='full'),common.assign(cohort='common')]).to_csv(P/'augmented_full_common_seed_blocks.csv',index=False);seed.groupby(['dataset','mode_key','target_fpr'])[metrics].agg(['count','mean','std']).to_csv(P/'augmented_final_seed_summary.csv')
+print('replayed',len(need),'datasets',need.dataset.value_counts().to_dict());print('stage rows',len(d))
+
+if 'no_alarm' in d.columns:
+ d.groupby(['dataset','mode_key','target_fpr','stage']).agg(n=('no_alarm','size'),no_alarm_count=('no_alarm','sum'),no_alarm_rate=('no_alarm','mean')).to_csv(P/'augmented_stage_no_alarm.csv')
+config_keys=['dataset','sequence','variant','seed','draw','mode_key','target_fpr','included']
+cfg=d.groupby(config_keys).agg(stages=('stage','nunique'),any_violation=('exceeds','any'),any_above_2x=('exceeds2','any'),any_above_10x=('exceeds10','any'),all_no_alarm=('no_alarm','all'),max_fpr=('actual_fpr','max')).reset_index()
+cfg['expected_stages']=cfg.dataset.map({'CIC_IDS2017':4,'USTC':3}); assert cfg.stages.eq(cfg.expected_stages).all();cfg['all_within']=~cfg.any_violation;cfg.to_csv(P/'augmented_configurations.csv',index=False)
+pd.concat([cfg.assign(cohort='full'),cfg[cfg.included].assign(cohort='common')]).groupby(['dataset','cohort','mode_key','target_fpr']).agg(n=('stages','size'),any_violation=('any_violation','mean'),any_above_2x=('any_above_2x','mean'),any_above_10x=('any_above_10x','mean'),all_within=('all_within','mean'),all_no_alarm=('all_no_alarm','mean'),max_fpr=('max_fpr','max')).to_csv(P/'augmented_violation_summary.csv')

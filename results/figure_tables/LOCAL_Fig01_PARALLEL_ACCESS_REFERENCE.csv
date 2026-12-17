@@ -1,0 +1,32 @@
+x,y,width,height,text
+0.02,0.79,0.26,0.15,"Audited reconstructed sample pool
+Session association-group split
+Base training +fixed5-shot arrivals"
+0.37,0.79,0.31,0.15,"Frozen representation +class statistics
+All-seen-class scores
+No Task ID /no historical raw replay"
+0.02,0.39,0.23,0.21,"C0
+Parameters /aggregate statistics
+Fixed base thresholds"
+0.28,0.39,0.23,0.21,"C1
+C0 +retained calibration features
+1024 session-group representatives"
+0.54,0.39,0.23,0.21,"C2
+Relaxed historical calibration
+score access (offline evaluation)"
+0.17,0.08,0.45,0.16,"Actual threshold-based operating points
+Flow FPR /Novel TPR /gated classification
+Access conditions reported separately"
+0.82,0.34,0.16,0.37,"EVALUATION ONLY
+
+Integer-FP budget
+diagnostic
+
+Reads evaluation
+normal labels
+
+Not deployment
+calibration"
+0.78,0.08,0.2,0.16,"Offline ranking reference
+Same integer FP budget
+Separate from actual operation"

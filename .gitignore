@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.pcap
+*.pcapng
+*.pt
+*.pth
+*.ckpt
+*.db
+.env
+.env.*
+*.pem
+*.key
+outputs/
+cache/

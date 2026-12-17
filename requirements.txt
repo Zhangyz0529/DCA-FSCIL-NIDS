@@ -1,0 +1,7 @@
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.2.2
+joblib==1.4.2
+# Historical runtime: PyTorch 2.1.2+cu121, installed separately per platform.
+# Raw packet reconstruction and historical modules may require additional packages.

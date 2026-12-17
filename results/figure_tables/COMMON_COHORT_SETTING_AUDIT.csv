@@ -1,0 +1,13 @@
+dataset,sequence,variant,included,required_operation_rows,missing_operation_rows,missing_final_diagnostic_rows,criterion
+CIC_IDS2017,A,B1,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,A,B2,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,A,B3-b,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,B,B1,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,B,B2,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,B,B3-b,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,C,B1,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,C,B2,False,400,16,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+CIC_IDS2017,C,B3-b,True,400,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+USTC,B_SESSION,B1,True,300,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+USTC,B_SESSION,B2,False,300,80,20,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"
+USTC,B_SESSION,B3-b,True,300,0,0,"Availability only: all5 seeds x2 draws, both targets, all post-base stages/modes; not performance"

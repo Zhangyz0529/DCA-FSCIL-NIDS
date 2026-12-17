@@ -1,0 +1,117 @@
+dataset,sequence,variant,seed,draw,target_fpr,stage,mode_key,source
+CIC_IDS2017,C,B2,123,0,0.001,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,123,0,0.001,1,D3-C2,actual operation
+CIC_IDS2017,C,B2,123,0,0.01,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,123,0,0.01,1,D3-C2,actual operation
+CIC_IDS2017,C,B2,123,1,0.001,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,123,1,0.001,1,D3-C2,actual operation
+CIC_IDS2017,C,B2,123,1,0.01,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,123,1,0.01,1,D3-C2,actual operation
+CIC_IDS2017,C,B2,2026,1,0.001,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,2026,1,0.001,1,D3-C2,actual operation
+CIC_IDS2017,C,B2,2026,1,0.01,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,2026,1,0.01,1,D3-C2,actual operation
+CIC_IDS2017,C,B2,3407,0,0.001,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,3407,0,0.001,1,D3-C2,actual operation
+CIC_IDS2017,C,B2,3407,0,0.01,1,D3-C1,actual operation
+CIC_IDS2017,C,B2,3407,0,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,42,0,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,42,0,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,42,0,0.001,2,D3-C1,actual operation
+USTC,B_SESSION,B2,42,0,0.001,2,D3-C2,actual operation
+USTC,B_SESSION,B2,42,0,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,42,0,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,42,0,0.01,2,D3-C1,actual operation
+USTC,B_SESSION,B2,42,0,0.01,2,D3-C2,actual operation
+USTC,B_SESSION,B2,42,1,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,42,1,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,42,1,0.001,2,D3-C1,actual operation
+USTC,B_SESSION,B2,42,1,0.001,2,D3-C2,actual operation
+USTC,B_SESSION,B2,42,1,0.001,3,D3-C1,actual operation
+USTC,B_SESSION,B2,42,1,0.001,3,D3-C2,actual operation
+USTC,B_SESSION,B2,42,1,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,42,1,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,42,1,0.01,2,D3-C1,actual operation
+USTC,B_SESSION,B2,42,1,0.01,2,D3-C2,actual operation
+USTC,B_SESSION,B2,42,1,0.01,3,D3-C1,actual operation
+USTC,B_SESSION,B2,42,1,0.01,3,D3-C2,actual operation
+USTC,B_SESSION,B2,123,0,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,123,0,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,123,0,0.001,2,D3-C1,actual operation
+USTC,B_SESSION,B2,123,0,0.001,2,D3-C2,actual operation
+USTC,B_SESSION,B2,123,0,0.001,3,D3-C1,actual operation
+USTC,B_SESSION,B2,123,0,0.001,3,D3-C2,actual operation
+USTC,B_SESSION,B2,123,0,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,123,0,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,123,0,0.01,2,D3-C1,actual operation
+USTC,B_SESSION,B2,123,0,0.01,2,D3-C2,actual operation
+USTC,B_SESSION,B2,123,0,0.01,3,D3-C1,actual operation
+USTC,B_SESSION,B2,123,0,0.01,3,D3-C2,actual operation
+USTC,B_SESSION,B2,123,1,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,123,1,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,123,1,0.001,2,D3-C1,actual operation
+USTC,B_SESSION,B2,123,1,0.001,2,D3-C2,actual operation
+USTC,B_SESSION,B2,123,1,0.001,3,D3-C1,actual operation
+USTC,B_SESSION,B2,123,1,0.001,3,D3-C2,actual operation
+USTC,B_SESSION,B2,123,1,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,123,1,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,123,1,0.01,2,D3-C1,actual operation
+USTC,B_SESSION,B2,123,1,0.01,2,D3-C2,actual operation
+USTC,B_SESSION,B2,123,1,0.01,3,D3-C1,actual operation
+USTC,B_SESSION,B2,123,1,0.01,3,D3-C2,actual operation
+USTC,B_SESSION,B2,2026,0,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2026,0,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2026,0,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2026,0,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2026,1,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2026,1,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2026,1,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2026,1,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,0,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,0,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,0,0.001,2,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,0,0.001,2,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,0,0.001,3,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,0,0.001,3,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,0,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,0,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,0,0.01,2,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,0,0.01,2,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,0,0.01,3,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,0,0.01,3,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,1,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,1,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,1,0.001,2,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,1,0.001,2,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,1,0.001,3,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,1,0.001,3,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,1,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,1,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,1,0.01,2,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,1,0.01,2,D3-C2,actual operation
+USTC,B_SESSION,B2,2027,1,0.01,3,D3-C1,actual operation
+USTC,B_SESSION,B2,2027,1,0.01,3,D3-C2,actual operation
+USTC,B_SESSION,B2,3407,1,0.001,1,D3-C1,actual operation
+USTC,B_SESSION,B2,3407,1,0.001,1,D3-C2,actual operation
+USTC,B_SESSION,B2,3407,1,0.01,1,D3-C1,actual operation
+USTC,B_SESSION,B2,3407,1,0.01,1,D3-C2,actual operation
+USTC,B_SESSION,B2,42,1,0.001,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,42,1,0.001,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,42,1,0.01,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,42,1,0.01,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,123,0,0.001,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,123,0,0.001,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,123,0,0.01,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,123,0,0.01,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,123,1,0.001,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,123,1,0.001,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,123,1,0.01,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,123,1,0.01,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,2027,0,0.001,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,2027,0,0.001,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,2027,0,0.01,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,2027,0,0.01,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,2027,1,0.001,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,2027,1,0.001,3,D3-C2,offline integer FP
+USTC,B_SESSION,B2,2027,1,0.01,3,D3-C1,offline integer FP
+USTC,B_SESSION,B2,2027,1,0.01,3,D3-C2,offline integer FP
